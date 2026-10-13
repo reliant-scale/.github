@@ -30,4 +30,6 @@ answers it as infrastructure rather than as reporting.
 Atlas is offered today as a **qualified controlled-pilot API**: credentials are opened with Reliant Scale.
 [Request access](https://reliantscale.com/atlas/integrate) · partnerships@reliantscale.com
 
-[RST Press products](https://reliantscale.com/products) — self-guided workbooks and kits for specific business jobs.
+[Agent Accountability Quickstart ($36)](https://reliantscale.com/products/agent-accountability-quickstart?utm_source=github&utm_medium=repository&utm_campaign=quickstart_canary&utm_content=QUICKSTART_MC_GITHUB_001) — a self-guided workbook for examining one consequential workflow through identity, evidence, authority, action, outcome, receipt and replay. No Atlas account, assessment, certification or consulting is included.
+
+[RST Press products](https://reliantscale.com/products) — the current self-guided product shelf.
